@@ -1,16 +1,75 @@
-# React + Vite
+# 🎓 Student Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive task management application built with React to practice and demonstrate core React concepts.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 **[View Live Demo](https://student-task-manager-react-five.vercel.app/)**
 
-## React Compiler
+## 📸 About the Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Student Task Manager allows users to create and manage their daily tasks.
 
-## Expanding the Oxlint configuration
+Users can add tasks, mark them as completed, delete tasks, and filter tasks based on their completion status. Tasks are also saved in the browser using `localStorage`, so they remain available after refreshing the page.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## ✨ Features
+
+- ➕ Add new tasks
+- ✅ Mark tasks as completed
+- 🔄 Mark completed tasks as incomplete
+- 🗑️ Delete tasks
+- 🔍 Filter all tasks and completed tasks
+- 📊 Display total task count
+- 📈 Display completed task count
+- 💾 Save tasks using `localStorage`
+- 📱 Responsive design
+
+## 🧠 React Concepts Practiced
+
+- JSX
+- Functional Components
+- Props
+- `useState`
+- `useEffect`
+- State Management
+- Event Handling
+- Forms
+- Controlled Components
+- Conditional Rendering
+- Lists and Keys
+- Array `map()`
+- Array `filter()`
+- Objects in State
+- Updating Objects inside Arrays
+- `localStorage`
+
+## 🛠️ Technologies Used
+
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+## 📁 Project Structure
+
+```text
+student-task-manager-react/
+│
+├── src/
+│   ├── components/
+│   │   ├── TaskForm.jsx
+│   │   ├── TaskStats.jsx
+│   │   ├── TaskFilters.jsx
+│   │   ├── TaskList.jsx
+│   │   └── TaskItem.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── public/
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
